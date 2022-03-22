@@ -1,15 +1,15 @@
 # **General Music**
-[1. Demo](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/Music/01_Demo.ogg)
+[1. Demo](https://github.com/AndreuMiroSabate/Colibri-Studios-Guerrilla-War/blob/8a2ae718dd205019b7820a9df2e4a48ea5fd87b1/Musica%20GW/01_Demo.ogg)
 
 ![inicio gw](https://user-images.githubusercontent.com/99949434/156918024-d700e312-7ae7-4565-aea7-7ec4fc95c780.png)
 
-[2. Credit](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/Music/02_Credit.ogg)
+[2. Credit](https://github.com/AndreuMiroSabate/Colibri-Studios-Guerrilla-War/blob/8a2ae718dd205019b7820a9df2e4a48ea5fd87b1/Musica%20GW/02_Credit.ogg)
 
-[3. Start](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/Music/03_Start.ogg)
+[3. Start](https://github.com/AndreuMiroSabate/Colibri-Studios-Guerrilla-War/blob/8a2ae718dd205019b7820a9df2e4a48ea5fd87b1/Musica%20GW/03_Start.ogg)
 
 ![start gw](https://user-images.githubusercontent.com/99949434/156937580-31e74f1f-61a9-4e97-822a-003cea649ae0.png)
 
-[4. Area 1 Music](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/Music/04_Advance-_Area-1_-4_-5_.ogg)
+[4. Area 1 Music](https://github.com/AndreuMiroSabate/Colibri-Studios-Guerrilla-War/blob/8a2ae718dd205019b7820a9df2e4a48ea5fd87b1/Musica%20GW/04_Advance-_Area-1_-4_-5_.ogg)
 
 ![lv 1 gw](https://user-images.githubusercontent.com/99949434/156918542-cf681d8e-f8c0-4336-87f4-0b4c3f5eecdd.png)
 
@@ -17,7 +17,7 @@
 
 ![boss lv 1 gw](https://user-images.githubusercontent.com/99949434/156918557-affaea56-315e-4efd-8b27-5571de6eea16.png)
 
-[6. Map](https://github.com/daniAtalaya/colibri-studios-GuerrillaWar/blob/Music/07_Map.ogg)
+[6. Map](https://github.com/AndreuMiroSabate/Colibri-Studios-Guerrilla-War/blob/8a2ae718dd205019b7820a9df2e4a48ea5fd87b1/Musica%20GW/07_Map.ogg)
 
 ![map gw](https://user-images.githubusercontent.com/99949434/156918809-cce2bdf4-7f41-4caa-9ab8-809dc13f0b1c.jpg)
 
